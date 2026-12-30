@@ -4,7 +4,7 @@
   "description": "Bobruisk Drive - offline 3D city game",
   "main": "main.js",
   "scripts": {
-    "start": "electron .",
+    "start": "electron . --disable-gpu--disable-gpu-composting--disable-gpu-rasterization",
     "build": "electron-builder"
   },
   "dependencies": {
