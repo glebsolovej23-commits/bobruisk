@@ -1,6 +1,9 @@
 const { app, BrowserWindow } = require('electron');
 const path = require('path');
 
+app.commandLine.appendSwitch('disable-gpu');
+app.commandLine.appendSwitch('disable-gpu-composting');
+
 function createWindow() {
   const win = new BrowserWindow({
     width: 1280,
@@ -15,7 +18,7 @@ function createWindow() {
   win.setMenuBarVisibility(false);
   win.loadFile('index.html');
 }
-app.dusableHardwareAcceleration();
+//app.dusableHardwareAcceleration();
 app.whenReady().then(createWindow);
 
 app.on('window-all-closed', () => {
