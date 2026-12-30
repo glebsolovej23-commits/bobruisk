@@ -18,7 +18,6 @@ function createWindow() {
   win.setMenuBarVisibility(false);
   win.loadFile('index.html');
 }
-//app.dusableHardwareAcceleration();
 app.whenReady().then(createWindow);
 
 app.on('window-all-closed', () => {
