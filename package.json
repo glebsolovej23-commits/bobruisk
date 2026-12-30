@@ -1,0 +1,24 @@
+{
+  "name": "bobruisk-drive",
+  "version": "1.0.0",
+  "description": "Bobruisk Drive - offline 3D city game",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "electron": "11.5.0",
+    "three": "0.150.0"
+  },
+  "devDependencies": {
+    "electron-builder": "22.14.13"
+  },
+  "build": {
+    "appId": "com.bobruisk.drive",
+    "productName": "BobruiskDrive",
+    "win": {
+      "target": "portable"
+    }
+  }
+} 
